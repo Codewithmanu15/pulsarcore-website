@@ -1,3 +1,4 @@
+/* • Theme colors: shared palette used throughout the page. */
 :root {
   --navy: #10264a;
   --navy-light: #173663;
@@ -10,6 +11,7 @@
   --border: #ded6c2;
 }
 
+/* • Base layout: global sizing and page defaults. */
 * {
   box-sizing: border-box;
 }
@@ -26,6 +28,7 @@ body {
   line-height: 1.6;
 }
 
+/* • Headings: shared type and heading colors. */
 h1,
 h2,
 h3,
@@ -59,6 +62,7 @@ h3 {
   font-size: 1.55rem;
 }
 
+/* • Header and navigation: top brand bar and page links. */
 header {
   display: flex;
   align-items: center;
@@ -95,6 +99,7 @@ nav a:focus-visible {
   color: var(--gold);
 }
 
+/* • Small-screen header: stacked navigation for narrow screens. */
 @media (max-width: 700px) {
   header {
     flex-direction: column;
@@ -107,6 +112,7 @@ nav a:focus-visible {
   }
 }
 
+/* • Main page layout: filter column on the left and content column on the right. */
 .page-layout {
   display: grid;
   grid-template-columns: minmax(240px, 290px) minmax(0, 1fr);
@@ -126,6 +132,7 @@ nav a:focus-visible {
   min-width: 0;
 }
 
+/* • Filter section: plain left-side filter container and fieldset headings. */
 .filter-section {
   padding: 0;
 }
@@ -142,6 +149,7 @@ legend {
   font-size: 1.75rem;
 }
 
+/* • Purpose-specific ranges: show purchase or rent options based on selection. */
 .rent-range {
   display: none;
 }
@@ -166,6 +174,7 @@ fieldset:has(#purpose option[value="buy"]:checked) .rent-range {
   display: none !important;
 }
 
+/* • Form controls: labels, text fields, dropdowns, and text areas. */
 label {
   display: block;
   margin-top: 1rem;
@@ -256,6 +265,7 @@ select option:hover {
   background: #dfe7f8;
 }
 
+/* • Action buttons: shared Filter, Clear, and Add a Property button treatment. */
 button,
 .button,
 .add-property-link {
@@ -325,6 +335,7 @@ button[type="reset"]:focus-visible {
   vertical-align: -0.04em;
 }
 
+/* • Right-side property sections: main list and add-property containers. */
 #property-list,
 #add-property {
   padding: 0;
@@ -335,6 +346,7 @@ button[type="reset"]:focus-visible {
   margin-top: 2.5rem;
 }
 
+/* • Property card grid and cards: responsive card layout and hover/glow states. */
 .property-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -418,6 +430,7 @@ button[type="reset"]:focus-visible {
   background: linear-gradient(135deg, #ead99e, #f1dfab);
 }
 
+/* • Add-property form: fields, photo upload, and helper text. */
 #add-property form p {
   max-width: 620px;
   margin: 1rem 0;
@@ -487,6 +500,7 @@ small {
   color: var(--muted);
 }
 
+/* • Footer: closing section. */
 footer {
   margin-top: 3rem;
   border-top: 4px solid var(--gold);
@@ -502,6 +516,7 @@ footer p {
   margin: 0;
 }
 
+/* • Tablet layout: stack filter and content areas when space is limited. */
 @media (max-width: 850px) {
   .page-layout {
     grid-template-columns: 1fr;
@@ -519,6 +534,7 @@ footer p {
   }
 }
 
+/* • Mobile layout: tighter spacing and full-width actions. */
 @media (max-width: 520px) {
   .page-layout {
     width: min(100% - 1.5rem, 1180px);

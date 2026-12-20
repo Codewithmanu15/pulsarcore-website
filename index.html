@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- • Document setup: character encoding, mobile sizing, fonts, and stylesheet. -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -14,7 +15,7 @@
 
 <body>
 
-  <!-- Website header and page navigation -->
+  <!-- • Website header: brand name and top-page navigation. -->
   <header id="top">
     <h1>ESTATEHUB</h1>
     <nav>
@@ -27,7 +28,7 @@
 
   <main class="page-layout">
 
-    <!-- Property filters -->
+    <!-- • Left-side section: filters used to choose the listing purpose and search options. -->
     <div class="filter-section">
       <form id="filter-properties-form" action="#property-list" method="get">
         <fieldset>
@@ -86,15 +87,15 @@
       </form>
     </div>
 
-    <!-- Property listings and property submission form -->
+    <!-- • Right-side section: contains the property list and property submission form. -->
     <div class="content-section">
 
-      <!-- Property list -->
+      <!-- • Property list: heading, property cards, and no-results message. -->
       <section id="property-list">
         <h2>Property List</h2>
 
         <div class="property-grid">
-          <!-- Property for sale: house -->
+          <!-- • Sale property card: house. -->
           <article class="property-card" data-purpose="buy" data-property-type="house" data-price="4500000">
             <img
               class="property-photo"
@@ -110,7 +111,7 @@
             </div>
           </article>
 
-          <!-- Property for sale: apartment -->
+          <!-- • Sale property card: apartment. -->
           <article class="property-card" data-purpose="buy" data-property-type="apartment" data-price="3200000">
             <img
               class="property-photo"
@@ -126,7 +127,7 @@
             </div>
           </article>
 
-          <!-- Property for sale: villa -->
+          <!-- • Sale property card: villa. -->
           <article class="property-card" data-purpose="buy" data-property-type="villa" data-price="85000000">
             <img
               class="property-photo"
@@ -142,7 +143,7 @@
             </div>
           </article>
 
-          <!-- Property for rent: apartment -->
+          <!-- • Rental property card: apartment. -->
           <article class="property-card" data-purpose="rent" data-property-type="apartment" data-price="24000">
             <img
               class="property-photo"
@@ -158,7 +159,7 @@
             </div>
           </article>
 
-          <!-- Property for rent: house -->
+          <!-- • Rental property card: house. -->
           <article class="property-card" data-purpose="rent" data-property-type="house" data-price="45000">
             <img
               class="property-photo"
@@ -174,7 +175,7 @@
             </div>
           </article>
 
-          <!-- Property for rent: villa -->
+          <!-- • Rental property card: villa. -->
           <article class="property-card" data-purpose="rent" data-property-type="villa" data-price="120000">
             <img
               class="property-photo"
@@ -193,7 +194,7 @@
         <p id="no-properties" hidden>No properties match your filter settings.</p>
       </section>
 
-      <!-- Add-property form -->
+      <!-- • Add-property form: listing details and optional photo uploads. -->
       <section id="add-property">
         <h2>Add a Property</h2>
 
@@ -252,7 +253,7 @@
     </div>
   </main>
 
-  <!-- Website footer -->
+  <!-- • Website footer: closing page information. -->
   <footer>
     <p>Properties</p>
   </footer>
