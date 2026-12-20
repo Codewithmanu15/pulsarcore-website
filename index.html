@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Properties</title>
+</head>
+<body>
+  <!-- Page header -->
+  <header>
+    <h1>Properties</h1>
+    <nav>
+      <a href="#property-list">Property List</a> |
+      <a href="#add-property">Add Property</a>
+    </nav>
+  </header>
+
+  <main class="page-layout">
+    <!-- Filter properties: left side -->
+    <div class="filter-section">
+      <form action="#property-list" method="get">
+        <fieldset>
+          <legend>Filter properties</legend>
+
+          <label for="filter-location">Location:</label>
+          <input id="filter-location" name="location" type="text" placeholder="Enter a location">
+
+          <label for="filter-min-price">Minimum price:</label>
+          <select id="filter-min-price" name="min-price">
+            <option value="">No minimum</option>
+            <option value="50000">50 thousand and above</option>
+            <option value="100000">1 lakh and above</option>
+            <option value="1000000">10 lakh and above</option>
+            <option value="5000000">50 lakh and above</option>
+          </select>
+
+          <label for="filter-max-price">Maximum price:</label>
+          <select id="filter-max-price" name="max-price">
+            <option value="">No maximum</option>
+            <option value="50000">50 thousand and below</option>
+            <option value="100000">1 lakh and below</option>
+            <option value="1000000">10 lakh and below</option>
+            <option value="5000000">50 lakh and below</option>
+          </select>
+
+          <label for="filter-property-type">Property type:</label>
+          <select id="filter-property-type" name="property-type">
+            <option value="">Any type</option>
+            <option value="house">House</option>
+            <option value="villa">Villa</option>
+            <option value="apartment">Apartment</option>
+            <option value="building">Building</option>
+            <option value="warehouse">Warehouse</option>
+          </select>
+
+          <button type="submit">Filter Properties</button>
+          <button type="reset">Clear Filters</button>
+        </fieldset>
+      </form>
+    </div>
+
+    <!-- Property list and add-property form: right side -->
+    <div class="content-section">
+      <section id="property-list">
+        <h2>Property List</h2>
+      </section>
+
+      <section id="add-property">
+        <h2>Add a Property</h2>
+        <form action="#" method="get">
+          <p>
+            <label for="property-name">Property name:</label><br>
+            <input id="property-name" name="property-name" type="text" required>
+          </p>
+          <p>
+            <label for="location">Location:</label><br>
+            <input id="location" name="location" type="text" required>
+          </p>
+          <p>
+            <label for="price">Price:</label><br>
+            <input id="price" name="price" type="number" min="0" required>
+          </p>
+          <p>
+            <label for="property-parts">Property parts:</label><br>
+            <textarea id="property-parts" name="property-parts" rows="6" cols="40" placeholder="One part per line"></textarea>
+          </p>
+          <button type="submit">Add Property</button>
+        </form>
+        <p><small>HTML-only page: submitted properties and filters are not processed automatically.</small></p>
+      </section>
+    </div>
+  </main>
+
+  <!-- Page footer -->
+  <footer>
+    <p>Properties</p>
+  </footer>
+</body>
+</html>
