@@ -198,7 +198,7 @@
       <section id="add-property">
         <h2>Add a Property</h2>
 
-        <form action="#" method="get">
+        <form id="add-property-form" action="#" method="get">
           <p>
             <label for="property-name">Property name:</label><br>
             <input id="property-name" name="property-name" type="text" required>
@@ -207,6 +207,17 @@
           <p>
             <label for="location">Location:</label><br>
             <input id="location" name="location" type="text" required>
+          </p>
+
+          <p>
+            <label for="new-property-type">Property type:</label><br>
+            <select id="new-property-type" name="property-type" required>
+              <option value="house">House</option>
+              <option value="villa">Villa</option>
+              <option value="apartment">Apartment</option>
+              <option value="building">Building</option>
+              <option value="warehouse">Warehouse</option>
+            </select>
           </p>
 
           <p>
@@ -247,8 +258,6 @@
 
           <button type="submit">Add Property</button>
         </form>
-
-        <p><small>HTML-only page: submitted properties and filters are not processed automatically.</small></p>
       </section>
     </div>
   </main>
@@ -258,5 +267,6 @@
     <p>Properties</p>
   </footer>
 
+  <script src="script.js?v=2"></script>
 </body>
 </html>
