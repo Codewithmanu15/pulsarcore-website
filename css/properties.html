@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- • Document setup: character encoding, mobile sizing, fonts, and stylesheet. -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lato:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="properties.css">
+  <link rel="stylesheet" href="navigation.css">
+  <script src="../js/navigation.js" defer></script>
+  <script src="../js/script.js" defer></script>
+
+  <title>Properties</title>
+</head>
+<body>
+  <!-- • Website header: brand name and top-page navigation. -->
+  <header id="top" class="site-header">
+    <a class="brand" href="../index.html" aria-label="DreamDwell home">
+      <span class="brand-mark">⌂</span>
+      <span>
+        <strong>Dream<span>Dwell</span></strong>
+        <small>Where Dreams Find a Home.</small>
+      </span>
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="../index.html">Home</a>
+      <a class="active" href="#property-list" aria-current="page">Properties</a>
+      <a href="../about.html">About Us</a>
+      <a href="../contact.html">Contact Us</a>
+    </nav>
+  </header>
+
+  <main class="page-layout">
+
+    <!-- • Left-side section: filters used to choose the listing purpose and search options. -->
+    <div class="filter-section">
+      <form id="filter-properties-form" action="#property-list" method="get">
+        <fieldset>
+          <legend>Filter properties</legend>
+
+          <label for="purpose">Looking to:</label>
+          <select id="purpose" name="purpose">
+            <option value="buy">Buy a property</option>
+            <option value="rent">Take a property on rent</option>
+            <option value="all">Buy or rent</option>
+          </select>
+
+          <label for="filter-location">Location:</label>
+          <input
+            id="filter-location"
+            name="location"
+            type="text"
+            placeholder="Enter a location"
+          >
+
+          <div class="purchase-range range-group">
+            <label for="purchase-price-range">Purchase price range:</label>
+            <select id="purchase-price-range" name="purchase-price-range">
+              <option value="">Any purchase price</option>
+              <option value="1000000-5000000">10 lakh to 50 lakh</option>
+              <option value="5000000-10000000">50 lakh to 1 crore</option>
+              <option value="10000000-100000000">1 crore to 10 crore</option>
+              <option value="100000000-200000000">10 crore to 20 crore</option>
+            </select>
+          </div>
+
+          <div class="rent-range range-group">
+            <label for="monthly-rent-range">Monthly rent range:</label>
+            <select id="monthly-rent-range" name="monthly-rent-range">
+              <option value="">Any monthly rent</option>
+              <option value="10000-25000">10 thousand to 25 thousand per month</option>
+              <option value="25000-50000">25 thousand to 50 thousand per month</option>
+              <option value="50000-100000">50 thousand to 1 lakh per month</option>
+              <option value="100000-200000">1 lakh to 2 lakh per month</option>
+            </select>
+          </div>
+
+          <label for="filter-property-type">Property type:</label>
+          <select id="filter-property-type" name="property-type">
+            <option value="">Any type</option>
+            <option value="house">House</option>
+            <option value="villa">Villa</option>
+            <option value="apartment">Apartment</option>
+            <option value="building">Building</option>
+            <option value="warehouse">Warehouse</option>
+          </select>
+
+          <button type="submit">Filter Properties</button>
+          <button type="reset">Clear Filters</button>
+          <a class="add-property-link" href="#add-property">Add a Property</a>
+        </fieldset>
+      </form>
+    </div>
+
+    <!-- • Right-side section: contains the property list and property submission form. -->
+    <div class="content-section">
+
+      <!-- • Property list: heading, property cards, and no-results message. -->
+      <section id="property-list">
+        <h2>Property List</h2>
+
+        <div class="property-grid">
+          <!-- • Sale property card: house. -->
+          <article class="property-card" data-purpose="buy" data-property-type="house" data-price="4500000">
+            <img
+              class="property-photo"
+              src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=900&q=80"
+              alt="Greenwood family house exterior"
+            >
+            <div class="property-card-content">
+              <span class="listing-badge sale">For sale</span>
+              <h3>Greenwood Family House</h3>
+              <p><strong>Location:</strong> Pune</p>
+              <p><strong>Price:</strong> ₹45 lakh</p>
+              <p>3 bedrooms, 2 bathrooms, garden access</p>
+            </div>
+          </article>
+
+          <!-- • Sale property card: apartment. -->
+          <article class="property-card" data-purpose="buy" data-property-type="apartment" data-price="3200000">
+            <img
+              class="property-photo"
+              src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=900&q=80"
+              alt="Sunrise city apartment interior"
+            >
+            <div class="property-card-content">
+              <span class="listing-badge sale">For sale</span>
+              <h3>Sunrise City Apartment</h3>
+              <p><strong>Location:</strong> Bengaluru</p>
+              <p><strong>Price:</strong> ₹32 lakh</p>
+              <p>2 bedrooms, 1 parking space, city view</p>
+            </div>
+          </article>
+
+          <!-- • Sale property card: villa. -->
+          <article class="property-card" data-purpose="buy" data-property-type="villa" data-price="85000000">
+            <img
+              class="property-photo"
+              src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=80"
+              alt="Lakeview luxury villa"
+            >
+            <div class="property-card-content">
+              <span class="listing-badge sale">For sale</span>
+              <h3>Lakeview Luxury Villa</h3>
+              <p><strong>Location:</strong> Hyderabad</p>
+              <p><strong>Price:</strong> ₹8.5 crore</p>
+              <p>4 bedrooms, private pool, gated community</p>
+            </div>
+          </article>
+
+          <!-- • Rental property card: apartment. -->
+          <article class="property-card" data-purpose="rent" data-property-type="apartment" data-price="24000">
+            <img
+              class="property-photo"
+              src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=900&q=80"
+              alt="Central Park apartment interior"
+            >
+            <div class="property-card-content">
+              <span class="listing-badge rent">For rent</span>
+              <h3>Central Park Apartment</h3>
+              <p><strong>Location:</strong> Mumbai</p>
+              <p><strong>Monthly rent:</strong> ₹24,000</p>
+              <p>2 bedrooms, furnished, close to metro</p>
+            </div>
+          </article>
+
+          <!-- • Rental property card: house. -->
+          <article class="property-card" data-purpose="rent" data-property-type="house" data-price="45000">
+            <img
+              class="property-photo"
+              src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
+              alt="Garden Street rental home"
+            >
+            <div class="property-card-content">
+              <span class="listing-badge rent">For rent</span>
+              <h3>Garden Street Home</h3>
+              <p><strong>Location:</strong> Jaipur</p>
+              <p><strong>Monthly rent:</strong> ₹45,000</p>
+              <p>3 bedrooms, garden, parking available</p>
+            </div>
+          </article>
+
+          <!-- • Rental property card: villa. -->
+          <article class="property-card" data-purpose="rent" data-property-type="villa" data-price="120000">
+            <img
+              class="property-photo"
+              src="https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&fit=crop&w=900&q=80"
+              alt="Hilltop rental villa"
+            >
+            <div class="property-card-content">
+              <span class="listing-badge rent">For rent</span>
+              <h3>Hilltop Rental Villa</h3>
+              <p><strong>Location:</strong> Dehradun</p>
+              <p><strong>Monthly rent:</strong> ₹1.2 lakh</p>
+              <p>4 bedrooms, furnished, mountain view</p>
+            </div>
+          </article>
+        </div>
+        <p id="no-properties" hidden>No properties match your filter settings.</p>
+      </section>
+
+      
+<!-- Add Property Section -->
+<section id="add-property">
+  <h2>Add a Property</h2>
+
+  <form id="add-property-form" action="#" method="get">
+
+    <p>
+      <label for="property-name">Property name:</label><br>
+      <input id="property-name" name="property-name" type="text" required>
+    </p>
+
+    <p>
+      <label for="location">Location:</label><br>
+      <input id="location" name="location" type="text" required>
+    </p>
+
+    <p>
+      <label for="listing-purpose">Listing type:</label><br>
+      <select id="listing-purpose" name="listing-purpose" required>
+        <option value="buy">For sale</option>
+        <option value="rent">For rent</option>
+      </select>
+    </p>
+
+    <p>
+      <label for="property-type">Property type:</label><br>
+      <select id="property-type" name="property-type" required>
+        <option value="house">House</option>
+        <option value="villa">Villa</option>
+        <option value="apartment">Apartment</option>
+        <option value="building">Building</option>
+        <option value="warehouse">Warehouse</option>
+      </select>
+    </p>
+
+    <p>
+      <label for="price">Price or monthly rent:</label><br>
+      <input id="price" name="price" type="number" min="0" required>
+    </p>
+
+    <p>
+      <label for="property-photos">Property photos:</label><br>
+      <input id="property-photos" name="property-photos"
+        type="file" accept="image/*" multiple>
+      <small>You can select one or multiple property photos.</small>
+    </p>
+
+    <p>
+      <label for="property-parts">Property parts:</label><br>
+      <textarea id="property-parts" name="property-parts"
+        rows="6" cols="40" placeholder="One part per line"></textarea>
+    </p>
+
+    <button type="submit">Add Property</button>
+
+  </form>
+
+  <p><small>Properties and filters are processed in this browser session.</small></p>
+</section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a class="brand" href="../index.html" aria-label="DreamDwell home">
+          <span class="brand-mark">⌂</span>
+          <span>
+            <strong>Dream<span>Dwell</span></strong>
+            <small>Where Dreams Find a Home.</small>
+          </span>
+        </a>
+        <p>Your journey to a place you love starts here.</p>
+      </div>
+
+      <div>
+        <h3>Explore</h3>
+        <a href="../index.html">Home</a>
+        <a href="#property-list">Properties</a>
+        <a href="../about.html">About Us</a>
+        <a href="../contact.html">Contact Us</a>
+      </div>
+
+      <div>
+        <h3>Get in Touch</h3>
+        <p>✉ hello@dreamdwell.com</p>
+        <p>☎ +919515461417</p>
+        <p>⌖ Pune, Maharashtra, India</p>
+      </div>
+
+      <div>
+        <h3>Stay Inspired</h3>
+        <p>Get the latest property updates.</p>
+        <form class="newsletter" id="newsletterForm">
+          <input type="email" placeholder="Your email address" aria-label="Your email address" required>
+          <button type="submit" aria-label="Subscribe">→</button>
+        </form>
+        <small class="newsletter-message" id="newsletterMessage" aria-live="polite"></small>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 DreamDwell. All rights reserved.</span>
+      <span>Made for finding your place in the world.</span>
+    </div>
+  </footer>
+
+  <script src="properties.js" defer></script>
+</body>
+</html>
